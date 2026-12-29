@@ -5,7 +5,7 @@
         {
           "version": "11.0.0",
           "update_link": "https://github.com/vitaminac/zotero-github-star-count/releases/download/v11.0.0/zotero-github-star-count-11.0.0.xpi",
-          "update_hash": "sha256:fe033e8fb39a6aa1ccd7828f1d3ac89842c4f59e2173da3a0f044c478584882a",
+          "update_hash": "sha256:840cba41cf10b1fb087314294dcd039013b56e0e775e69c9dbbc8687551f05bc",
           "applications": {
             "zotero": {
               "strict_min_version": "10.999",

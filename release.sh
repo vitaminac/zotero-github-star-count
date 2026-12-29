@@ -1,9 +1,9 @@
 #!/bin/sh
 
 # set the version for our plugin
-version="10.0.0"
-min_zotero_version="9.999"
-max_zotero_version="10.*"
+version="11.0.0"
+min_zotero_version="10.999"
+max_zotero_version="11.*"
 
 # patch plugin version
 sed -i -E "s/\"version\": *\"[^\"]+\"/\"version\": \"${version}\"/" package.json

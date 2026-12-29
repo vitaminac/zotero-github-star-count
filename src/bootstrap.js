@@ -10,11 +10,11 @@ function log(msg) {
 }
 
 function install() {
-  log('Installed GHSTAR 8.0.0');
+  log('Installed GHSTAR 11.0.0');
 }
 
 async function startup({ id, version, rootURI }, reason) {
-  log('Starting GHSTAR 8.0.0');
+  log('Starting GHSTAR 11.0.0');
 
   var aomStartup = Cc['@mozilla.org/addons/addon-manager-startup;1'].getService(
     Ci.amIAddonManagerStartup,
